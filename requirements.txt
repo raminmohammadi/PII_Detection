@@ -1,0 +1,9 @@
+tensorflow
+keras-tuner
+ipython
+pandas
+numpy
+scipy
+mlflow
+tensorflow-io
+tensorflow_datasets
